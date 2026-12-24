@@ -56,6 +56,9 @@ console.log(Juser2.greeting);// this will print the function definition because 
 console.log("-----------------------------------------------------")
 Object.freeze(Juser2); // this will freeze the object and you can't add any new property to it.
 
-Juser2.email = "sasgoswami@deloitte.com";
+Object.seal(Juser2); // this will seal the object and you can't add any new property to it but you can modify the existing properties.
+
+Juser2.email = "sasgoswami@deloitte.com";// this is due to the freeze method and 
+//this will not change the email because the object is frozen.
 
 console.log(Juser2.email); // this will not change the email because the object is frozen.
